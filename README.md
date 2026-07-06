@@ -13,8 +13,6 @@ Then open **http://localhost:3000**.
 npm test
 ```
 
-> ⚠️ **One test fails on purpose.** `splitAmount shares always sum back to the original total` is the bug described in **issue #1** (`ISSUES.md`). It's the target of the training session — leave it failing until then.
-
 ## How it works
 | Part | File |
 |---|---|
